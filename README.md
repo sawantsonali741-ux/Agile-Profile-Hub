@@ -14,3 +14,5 @@ profile hub is a personal portfolio website that showcase an individual's educat
 ## Tools Used 
 -GitHub
 
+## Branching Strategy
+-feature branch- aboutus: provide information about personal details,education,skills,career goals
