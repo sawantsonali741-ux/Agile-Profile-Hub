@@ -16,3 +16,11 @@ profile hub is a personal portfolio website that showcase an individual's educat
 
 ## Branching Strategy
 -feature branch- aboutus: provide information about personal details,education,skills,career goals.
+-feature branch:- Home:The main contact of the website will be seen.
+
+Contact:The user can contact to the portfolio website,if they have some questions.
+##Branching Stratergy
+-feauture branch=  login:user can login and filled credentials
+                   Register:user can create new account
+                  
+
