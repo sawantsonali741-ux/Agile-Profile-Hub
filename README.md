@@ -14,6 +14,10 @@ profile hub is a personal portfolio website that showcase an individual's educat
 ## Tools Used 
 -GitHub
 
+## Branching Strategy
+-feature branch:- Home:The main contact of the website will be seen.
+
+Contact:The user can contact to the portfolio website,if they have some questions.
 ##Branching Stratergy
 -feauture branch=  login:user can login and filled credentials
                    Register:user can create new account
