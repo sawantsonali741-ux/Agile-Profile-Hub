@@ -2,7 +2,7 @@
 
 ##Project Description
 
-profile hub is a personal portfolio website that showcase an individual's education,skills,projects,certificates,achievement and personal profile in one place.
+profile hub is a personal portfolio website that showcase an individual's education,skills,projects,certificates,acheivements and personal profile in one place.
 
 ##Team Members
 
