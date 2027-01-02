@@ -19,6 +19,7 @@ profile hub is a personal portfolio website that showcase an individual's educat
 -GitHub
 
 ***Branching Strategy***
+
 1)feauture branch=  login:user can login and filled credentials
                    Register:user can create new account
 
@@ -127,4 +128,6 @@ A user story is considered Done when:
       -No critical bugs remain
       -Documentation is updated
       -Feature is deployed to test environment
+
+  
 
