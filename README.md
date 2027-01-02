@@ -30,18 +30,27 @@ profile hub is a personal portfolio website that showcase an individual's educat
 1)Internal Stakeholders
 
 Website Owner -Provides personal information, skills and project details.
+
 Website Developer -Designs and develops the website.
+
 Website Administrator -Manages website content and user accounts.
+
 Content Manager -Updates text, images and information.
+
 Tester -Checks website functionality and identifies errors.
 
 2. External Stakeholders
 
 Visitors -Browse and explore the portfolio website.
+
 Recruiters -Review personal details, education and skills.
+
 Employers -Evaluate technical and professional abilities.
+
 Potential Clients -View projects and contact the website owner.
+
 Students -Explore the portfolio for learning and reference.
+
 Registered Users -Log in and access their accounts.
  
 ***User Stories – ProfileHub***
@@ -97,6 +106,7 @@ When the page loads.
 Then contact information is displayed.
 
 ***Definition of Ready (DoR)***
+
 A user story is considered Ready when:
       -Clear description is available
       -Acceptance criteria are defined
@@ -105,6 +115,7 @@ A user story is considered Ready when:
       -Estimated by the team
 
 ***Definition of Done (DoD)***
+
 A user story is considered Done when:
       -Code is completed and reviewed
       -Acceptance criteria are satisfied
