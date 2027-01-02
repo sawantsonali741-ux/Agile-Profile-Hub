@@ -7,11 +7,15 @@ profile hub is a personal portfolio website that showcase an individual's educat
 ***Team Members***
 
 -Sonali Ashok Sawant
+
 -Nikita Ghisaram Choudhary
+
 -Shravani Pandurang Dasawadkar
+
 -Anushree Mahesh Agale
 
 ***Tools Used***
+
 -GitHub
 
 ***Branching Strategy***
