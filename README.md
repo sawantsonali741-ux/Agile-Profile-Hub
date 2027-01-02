@@ -17,13 +17,16 @@ profile hub is a personal portfolio website that showcase an individual's educat
 ***Branching Strategy***
 1)feauture branch=  login:user can login and filled credentials
                    Register:user can create new account
+
 2)feature branch:- Home:The main contact of the website will be seen.
                    Contact:The user can contact to the portfolio website,if they have some questions.
+
 3)feature branch- aboutus: provide information about personal details,education,skills,career goals.
 
 4)feature branch:- skills:skills include technical knowledge,communication,teamwork,leadership,problem-solving,creativity,time management,decision-making and ability to learn new technologies
 
 ***Stakeholders***:-
+
 1)Internal Stakeholders
 
 Website Owner -Provides personal information, skills and project details.
